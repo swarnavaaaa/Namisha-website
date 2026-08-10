@@ -172,6 +172,10 @@ header_template = """<!DOCTYPE html>
   <meta name="description" content="Namisha Chamaria - Psychoanalytically-oriented Psychotherapy in Mumbai and Online.">
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T8BJ5GRR"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
   <!-- Navigation -->
   <header>
